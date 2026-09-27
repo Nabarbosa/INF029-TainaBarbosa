@@ -99,7 +99,7 @@ int main(){
                 char trocado = trocaCaracter(vetor, qtd);
 
                 if(trocado != '\0'){
-                    printf("Caracter trocado: %c\n", trocado);
+                    printf("Caracter trocado foi: %c\n", trocado);
                 }else{
                     printf("Nenhum caracter foi trocado.\n");
                 }
