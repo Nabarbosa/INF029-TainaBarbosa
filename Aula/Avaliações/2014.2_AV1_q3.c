@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#define TAM 4
+#define TAM 10
 
 void insereCaracter(char vetor[], int *qtd){
 
